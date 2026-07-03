@@ -1,0 +1,47 @@
+﻿=== SECTION ANALYSIS ===
+File size: 486352 characters
+
+========================================
+TITLE: Sobre (Found at position: 452190)
+========================================
+iv",{className:"relative rounded-3xl overflow-hidden border border-white/10 aspect-[4/5]",children:[(0,Nt.jsx)("img",{src:jc,alt:"Vagner Milioli",className:"w-full h-full object-cover",loading:"lazy"}),(0,Nt.jsx)("div",{className:"absolute bottom-4 left-4 rounded-full bg-black/70 backdrop-blur border border-white/10 text-white text-[10px] sm:text-xs font-bold uppercase tracking-widest px-3 py-1.5",children:mc})]})}),(0,Nt.jsxs)("div",{className:"lg:col-span-7",children:[(0,Nt.jsx)(gd,{overline:"Sobre",align:"left",title:(0,Nt.jsxs)(Nt.Fragment,{children:["Quem \xe9 ",(0,Nt.jsx)("span",{className:"text-gradient-yo",children:"Vagner Milioli?"})]})}),(0,Nt.jsx)("div",{className:"mt-6 space-y-4 text-neutral-300 text-base leading-relaxed",children:Dc.map((e,t)=>(0,Nt.jsx)("p",{className:t===Dc.length-1?"text-neutral-400":"",children:e},t))}),(0,Nt.jsxs)("a",{href:yc,target:"_blank",rel:"noopener noreferrer","data-testid":"personal-about-instagram",className:"mt-6 inline-flex items-center gap-2 t
+
+NOT FOUND: Por que presencial
+
+NOT FOUND: Transformações reais
+
+========================================
+TITLE: Investimento (Found at position: 455671)
+========================================
+-r from-yellow-400 to-orange-500 text-black font-bold px-6 py-3.5 text-sm uppercase tracking-widest hover:-translate-y-0.5 shadow-[0_0_30px_rgba(250,204,21,0.35)] transition-all",children:[(0,Nt.jsx)(ud,{className:"w-4 h-4"})," Quero ser o pr\xf3ximo ",(0,Nt.jsx)(Zc,{className:"w-4 h-4"})]})})]})}),(0,Nt.jsx)("section",{id:"planos",className:"relative py-20 sm:py-28 border-t border-white/5",children:(0,Nt.jsxs)("div",{className:"max-w-7xl mx-auto px-5 sm:px-8",children:[(0,Nt.jsx)(gd,{overline:"Investimento",title:(0,Nt.jsxs)(Nt.Fragment,{children:["Escolha seu ",(0,Nt.jsx)("span",{className:"text-gradient-yo",children:"plano"})]}),description:"Planos mensais presenciais. Avalia\xe7\xe3o f\xedsica inclusa em todos."}),(0,Nt.jsx)("div",{className:"mt-14 grid gap-5 sm:grid-cols-2 lg:grid-cols-4",children:zc.map((e,t)=>(0,Nt.jsxs)(md,{delay:.06*t,className:`relative rounded-3xl p-6 sm:p-7 flex flex-col ${e.highlight?"bg-gradient-to-br from-yellow-400/10 via-neutral-900 to-orange-500/10 border border-
+
+========================================
+TITLE: Pagamento (Found at position: 459188)
+========================================
+-${t}`,children:[(0,Nt.jsxs)("span",{className:"font-heading text-yellow-400 text-sm",children:["0",t+1]}),(0,Nt.jsx)("span",{dangerouslySetInnerHTML:{__html:e.replace(/([A-Z\xc3\xc7 ]{3,})/g,"<strong class='text-gradient-yo'>$1</strong>")}})]},t))})]})]})}),(0,Nt.jsx)("section",{className:"relative py-20 sm:py-28 border-t border-white/5",children:(0,Nt.jsxs)("div",{className:"max-w-7xl mx-auto px-5 sm:px-8 grid lg:grid-cols-2 gap-10",children:[(0,Nt.jsxs)(md,{children:[(0,Nt.jsx)(gd,{overline:"Pagamento",align:"left",title:(0,Nt.jsxs)(Nt.Fragment,{children:["Formas de ",(0,Nt.jsx)("span",{className:"text-gradient-yo",children:"pagamento"})]}),description:"Facilidade e praticidade para come\xe7ar sua transforma\xe7\xe3o."}),(0,Nt.jsxs)("div",{className:"mt-8 grid sm:grid-cols-2 gap-4",children:[(0,Nt.jsxs)("div",{className:"glass-card rounded-2xl p-6","data-testid":"personal-payment-dinheiro",children:[(0,Nt.jsx)("div",{className:"inline-flex items-center justify-center w-11 h-11 rounded-xl bg-
+
+NOT FOUND: Localização
+
+========================================
+TITLE: Perguntas frequentes (Found at position: 484497)
+========================================
+nsition-all",children:["Ver no Google ",(0,Nt.jsx)(Eh,{className:"w-4 h-4"})]}),(0,Nt.jsxs)("a",{href:kc,target:"_blank",rel:"noopener noreferrer","data-testid":"online-google-review",className:"inline-flex items-center gap-2 rounded-full bg-gradient-to-r from-yellow-400 to-orange-500 text-black font-bold px-5 py-3 text-xs uppercase tracking-widest hover:-translate-y-0.5 transition-all",children:["Avaliar no Google ",(0,Nt.jsx)(Zc,{className:"w-4 h-4"})]})]})]})}),(0,Nt.jsx)(hh,{items:Uc,title:"Perguntas frequentes sobre a consultoria online",testid:"online-faq"}),(0,Nt.jsx)("section",{className:"relative py-20 border-t border-white/5",children:(0,Nt.jsx)("div",{className:"max-w-5xl mx-auto px-5 sm:px-8",children:(0,Nt.jsxs)(md,{className:"relative overflow-hidden rounded-3xl p-8 sm:p-12 bg-gradient-to-br from-yellow-400 to-orange-500 text-black",children:[(0,Nt.jsx)("div",{className:"absolute inset-0 noise opacity-40"}),(0,Nt.jsxs)("div",{className:"relative grid md:grid-cols-2 gap-6 items-center",childr
+
+NOT FOUND: Seu treinador
+
+NOT FOUND: O que você recebe
+
+========================================
+TITLE: Como funciona (Found at position: 377542)
+========================================
+u\xe7\xe3o correta e \xe0 evolu\xe7\xe3o do aluno. Treinos eficientes e bem organizados."},{name:"Silvia Roberta",rating:5,text:"\ud83d\udcaa\ud83c\udffb\ud83d\udc4f\ud83c\udfbb"},{name:"La\xeds Bertol",rating:5,text:"Profissional top!!"},{name:"Amanda Paluski",rating:5,text:"Personal muito atencioso e profissional, estou vendo muitos resultados com o acompanhamento dele \ud83d\udc4f"},{name:"Luiz Wilhelm",rating:5,text:"Excelente profissional, muito capacitado e muito gente boa kkkk"}],Uc=[{q:"Como funciona a consultoria online?",a:"Ap\xf3s o pagamento, voc\xea recebe em at\xe9 24h o formul\xe1rio de anamnese. Depois de preenchido, entrego seu plano completo em at\xe9 72h, com treinos, protocolo alimentar e acesso ao app MFIT."},{q:"Preciso ter experi\xeancia em academia?",a:"N\xe3o. Atendo do iniciante ao avan\xe7ado. Cada planilha \xe9 constru\xedda respeitando seu n\xedvel atual, objetivos e limita\xe7\xf5es."},{q:"Quais s\xe3o as formas de pagamento?",a:"PIX e Boleto Banc\xe1rio t\xeam 10% de 
+
+NOT FOUND: Antes e depois
+
+NOT FOUND: Avaliações do Google
+
+========================================
+TITLE: Vagner Milioli (Found at position: 369336)
+========================================
+{d:"M4 18h16",key:"19g7jn"}],["path",{d:"M4 6h16",key:"1o0s65"}]]),fc=uc("instagram",[["rect",{width:"20",height:"20",x:"2",y:"2",rx:"5",ry:"5",key:"2e1cvw"}],["path",{d:"M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z",key:"9exkf1"}],["line",{x1:"17.5",x2:"17.51",y1:"6.5",y2:"6.5",key:"r4j83e"}]]),pc=uc("map-pin",[["path",{d:"M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0",key:"1r0f0z"}],["circle",{cx:"12",cy:"10",r:"3",key:"ilqhr7"}]]),hc="Vagner Milioli",mc="CREF: PR-049384",gc="vagnermiliolipersonal",yc="https://www.instagram.com/vagnermiliolipersonal/",vc="5545998135019",bc="+55 45 99813-5019",xc="Academia Estimoove",wc="Av. Rep\xfablica Argentina, 4194 \u2014 Panorama, Foz do Igua\xe7u - PR",kc="https://g.page/r/CXgyWIlOqXiwEAE/review",Sc=e=>`https://wa.me/${vc}?text=${encodeURIComponent(e)}`,Ec="/logo-vm-performance.png",jc="https://customer-assets.emergentagent.com/job_vm-training-portal-1/artifacts/7aoxpw8f_eu%20de%20preto.png",Cc="https
+
